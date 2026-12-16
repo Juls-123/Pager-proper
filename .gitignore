@@ -1,1 +1,13 @@
 venv
+voice_venv/
+__pycache__
+new_env*/.venv
+media_uploads/
+media_uploads/*
+drive_storage/
+.env
+*.log
+.DS_Store
+device_data/
+.env
+admin_master_key/
